@@ -1,4 +1,6 @@
+@use "sass:list";
 @use "sass:map";
+@use "sass:meta";
 @use "sass:string";
 @use "../functions/index.scss" as functions;
 @use "../variables/index.scss" as variables;
@@ -33,136 +35,127 @@
   $lightnessOffset,
   $srcColorName,
   $destColorName,
-  $pseudoName,
   $componentName: ""
 ) {
-  $srcColorName: $srcColorName;
-  $destColorName: $destColorName;
-
-  $pseudo: "";
-  @if ($pseudoName != "plain") {
-    $pseudo: "-#{$pseudoName}";
+  $pseudoClasses: "plain";
+  $addedPseudoClasses: map.get($colorShade, "pseudoClasses");
+  @if ($addedPseudoClasses != null) {
+    $pseudoClasses: list.join($pseudoClasses, $addedPseudoClasses);
   }
 
-  $component: "";
-  @if ($componentName != "") {
-    $component: "-#{$componentName}";
-  }
+  @each $pseudoName in $pseudoClasses {
+    $pseudo: "";
+    $pseudoLightLightnessOffsetFore: 0;
+    $pseudoLightLightnessOffsetBack: 0;
+    $pseudoLightLightnessOffsetBorder: 0;
+    $pseudoDarkLightnessOffsetFore: 0;
+    $pseudoDarkLightnessOffsetBack: 0;
+    $pseudoDarkLightnessOffsetBorder: 0;
 
-  $fore: map.get($colorShade, "fore");
-  @if ($fore != null) {
-    $light: map.get($fore, "light");
-    $dark: map.get($fore, "dark");
-    @if ($light != null and $dark != null) {
-      $lightStr: functions.colorLightnessNumberToString(
-        $light + $lightnessOffset
-      );
-      $darkStr: functions.colorLightnessNumberToString(
-        $dark + $lightnessOffset
-      );
-      --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-fore: light-dark(
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
-      );
+    @if ($pseudoName != "plain") {
+      $pseudo: "-#{$pseudoName}";
     }
-  }
 
-  $back: map.get($colorShade, "back");
-  @if ($back != null) {
-    $light: map.get($back, "light");
-    $dark: map.get($back, "dark");
-    @if ($light != null and $dark != null) {
-      $lightStr: functions.colorLightnessNumberToString(
-        $light + $lightnessOffset
-      );
-      $darkStr: functions.colorLightnessNumberToString(
-        $dark + $lightnessOffset
-      );
-      --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-back: light-dark(
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
-      );
+    @if ($pseudoName == "focus") {
+      $pseudoLightLightnessOffsetFore: variables.$color-lightness-offset-focus-fore;
+      $pseudoLightLightnessOffsetBack: variables.$color-lightness-offset-focus-back;
+      $pseudoLightLightnessOffsetBorder: variables.$color-lightness-offset-focus-border;
+      $pseudoDarkLightnessOffsetFore: variables.$color-lightness-offset-focus-fore;
+      $pseudoDarkLightnessOffsetBack: variables.$color-lightness-offset-focus-back;
+      $pseudoDarkLightnessOffsetBorder: variables.$color-lightness-offset-focus-border;
+    } @else if ($pseudoName == "hover") {
+      $pseudoLightLightnessOffsetFore: variables.$color-lightness-offset-hover-fore;
+      $pseudoLightLightnessOffsetBack: variables.$color-lightness-offset-hover-back;
+      $pseudoLightLightnessOffsetBorder: variables.$color-lightness-offset-hover-border;
+      $pseudoDarkLightnessOffsetFore: variables.$color-lightness-offset-hover-fore;
+      $pseudoDarkLightnessOffsetBack: variables.$color-lightness-offset-hover-back;
+      $pseudoDarkLightnessOffsetBorder: variables.$color-lightness-offset-hover-border;
+    } @else if ($pseudoName == "active") {
+      $pseudoLightLightnessOffsetFore: variables.$color-lightness-offset-active-fore;
+      $pseudoLightLightnessOffsetBack: variables.$color-lightness-offset-active-back;
+      $pseudoLightLightnessOffsetBorder: variables.$color-lightness-offset-active-border;
+      $pseudoDarkLightnessOffsetFore: variables.$color-lightness-offset-focus-fore;
+      $pseudoDarkLightnessOffsetBack: variables.$color-lightness-offset-active-back;
+      $pseudoDarkLightnessOffsetBorder: variables.$color-lightness-offset-active-border;
+    } @else if ($pseudoName == "visited") {
+      $pseudoLightLightnessOffsetFore: variables.$color-lightness-offset-visited-fore;
+      $pseudoLightLightnessOffsetBack: variables.$color-lightness-offset-visited-back;
+      $pseudoLightLightnessOffsetBorder: variables.$color-lightness-offset-visited-border;
+      $pseudoDarkLightnessOffsetFore: variables.$color-lightness-offset-visited-fore;
+      $pseudoDarkLightnessOffsetBack: variables.$color-lightness-offset-visited-back;
+      $pseudoDarkLightnessOffsetBorder: variables.$color-lightness-offset-visited-border;
+    } @else if ($pseudoName == "disabled") {
+      $pseudoLightLightnessOffsetFore: variables.$color-light-lightness-offset-disabled-fore;
+      $pseudoLightLightnessOffsetBack: variables.$color-light-lightness-offset-disabled-back;
+      $pseudoLightLightnessOffsetBorder: variables.$color-light-lightness-offset-disabled-border;
+      $pseudoDarkLightnessOffsetFore: variables.$color-dark-lightness-offset-disabled-fore;
+      $pseudoDarkLightnessOffsetBack: variables.$color-dark-lightness-offset-disabled-back;
+      $pseudoDarkLightnessOffsetBorder: variables.$color-dark-lightness-offset-disabled-border;
     }
-  }
 
-  $border: map.get($colorShade, "border");
-  @if ($border != null) {
-    $light: map.get($border, "light");
-    $dark: map.get($border, "dark");
-    @if ($light != null and $dark != null) {
-      $lightStr: functions.colorLightnessNumberToString(
-        $light + $lightnessOffset
-      );
-      $darkStr: functions.colorLightnessNumberToString(
-        $dark + $lightnessOffset
-      );
-      --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-border: light-dark(
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
-      );
+    $component: "";
+    @if ($componentName != "") {
+      $component: "-#{$componentName}";
     }
-  }
 
-  $placeholder: map.get($colorShade, "placeholder");
-  @if ($placeholder != null) {
-    $light: map.get($placeholder, "light");
-    $dark: map.get($placeholder, "dark");
-    @if ($light != null and $dark != null) {
-      $lightStr: functions.colorLightnessNumberToString(
-        $light + $lightnessOffset
-      );
-      $darkStr: functions.colorLightnessNumberToString(
-        $dark + $lightnessOffset
-      );
-      --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-placeholder: light-dark(
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
-      );
-    }
-  }
-
-  $shadow: map.get($colorShade, "shadow");
-  @if ($shadow != null) {
-    $light: map.get($shadow, "light");
-    $dark: map.get($shadow, "dark");
-    @if ($light != null and $dark != null) {
-      $lightStr: functions.colorLightnessNumberToString(
-        $light + $lightnessOffset
-      );
-      $darkStr: functions.colorLightnessNumberToString(
-        $dark + $lightnessOffset
-      );
-      --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-shadow: light-dark(
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
-        var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
-      );
-    }
-  }
-
-  $scrollbar: map.get($colorShade, "scrollbar");
-  @if ($scrollbar != null) {
-    $scrollbarThumb: map.get($scrollbar, "thumb");
-    @if ($scrollbarThumb != null) {
-      $light: map.get($scrollbarThumb, "light");
-      $dark: map.get($scrollbarThumb, "dark");
+    $fore: map.get($colorShade, "fore");
+    @if ($fore != null) {
+      $light: map.get($fore, "light");
+      $dark: map.get($fore, "dark");
       @if ($light != null and $dark != null) {
         $lightStr: functions.colorLightnessNumberToString(
-          $light + $lightnessOffset
+          $light + $lightnessOffset + $pseudoLightLightnessOffsetFore
         );
         $darkStr: functions.colorLightnessNumberToString(
-          $dark + $lightnessOffset
+          $dark + $lightnessOffset + $pseudoDarkLightnessOffsetFore
         );
-        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-scrollbar-thumb: light-dark(
+        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-fore: light-dark(
           var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
           var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
         );
       }
     }
 
-    $scrollbarTrack: map.get($scrollbar, "track");
-    @if ($scrollbarTrack != null) {
-      $light: map.get($scrollbarTrack, "light");
-      $dark: map.get($scrollbarTrack, "dark");
+    $back: map.get($colorShade, "back");
+    @if ($back != null) {
+      $light: map.get($back, "light");
+      $dark: map.get($back, "dark");
+      @if ($light != null and $dark != null) {
+        $lightStr: functions.colorLightnessNumberToString(
+          $light + $lightnessOffset + $pseudoLightLightnessOffsetBack
+        );
+        $darkStr: functions.colorLightnessNumberToString(
+          $dark + $lightnessOffset + $pseudoDarkLightnessOffsetBack
+        );
+        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-back: light-dark(
+          var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
+          var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
+        );
+      }
+    }
+
+    $border: map.get($colorShade, "border");
+    @if ($border != null) {
+      $light: map.get($border, "light");
+      $dark: map.get($border, "dark");
+      @if ($light != null and $dark != null) {
+        $lightStr: functions.colorLightnessNumberToString(
+          $light + $lightnessOffset + $pseudoLightLightnessOffsetBorder
+        );
+        $darkStr: functions.colorLightnessNumberToString(
+          $dark + $lightnessOffset + $pseudoDarkLightnessOffsetBorder
+        );
+        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-border: light-dark(
+          var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
+          var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
+        );
+      }
+    }
+
+    $placeholder: map.get($colorShade, "placeholder");
+    @if ($placeholder != null) {
+      $light: map.get($placeholder, "light");
+      $dark: map.get($placeholder, "dark");
       @if ($light != null and $dark != null) {
         $lightStr: functions.colorLightnessNumberToString(
           $light + $lightnessOffset
@@ -170,28 +163,83 @@
         $darkStr: functions.colorLightnessNumberToString(
           $dark + $lightnessOffset
         );
-        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-scrollbar-track: light-dark(
+        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-placeholder: light-dark(
           var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
           var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
         );
+      }
+    }
+
+    $shadow: map.get($colorShade, "shadow");
+    @if ($shadow != null) {
+      $light: map.get($shadow, "light");
+      $dark: map.get($shadow, "dark");
+      @if ($light != null and $dark != null) {
+        $lightStr: functions.colorLightnessNumberToString(
+          $light + $lightnessOffset
+        );
+        $darkStr: functions.colorLightnessNumberToString(
+          $dark + $lightnessOffset
+        );
+        --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-shadow: light-dark(
+          var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
+          var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
+        );
+      }
+    }
+
+    $scrollbar: map.get($colorShade, "scrollbar");
+    @if ($scrollbar != null) {
+      $scrollbarThumb: map.get($scrollbar, "thumb");
+      @if ($scrollbarThumb != null) {
+        $light: map.get($scrollbarThumb, "light");
+        $dark: map.get($scrollbarThumb, "dark");
+        @if ($light != null and $dark != null) {
+          $lightStr: functions.colorLightnessNumberToString(
+            $light + $lightnessOffset
+          );
+          $darkStr: functions.colorLightnessNumberToString(
+            $dark + $lightnessOffset
+          );
+          --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-scrollbar-thumb: light-dark(
+            var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
+            var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
+          );
+        }
+      }
+
+      $scrollbarTrack: map.get($scrollbar, "track");
+      @if ($scrollbarTrack != null) {
+        $light: map.get($scrollbarTrack, "light");
+        $dark: map.get($scrollbarTrack, "dark");
+        @if ($light != null and $dark != null) {
+          $lightStr: functions.colorLightnessNumberToString(
+            $light + $lightnessOffset
+          );
+          $darkStr: functions.colorLightnessNumberToString(
+            $dark + $lightnessOffset
+          );
+          --#{variables.$prefix}color-#{$destColorName}#{$component}#{$pseudo}-scrollbar-track: light-dark(
+            var(--#{variables.$prefix}color-#{$srcColorName}-#{$lightStr}),
+            var(--#{variables.$prefix}color-#{$srcColorName}-#{$darkStr})
+          );
+        }
       }
     }
   }
 }
 
-@mixin setColorShade(
+@mixin setActualColorShade(
   $colorShade,
   $lightnessOffset,
   $srcColorName,
-  $destColorName,
-  $name
+  $destColorName
 ) {
   @include setColor(
     $colorShade,
     $lightnessOffset,
     $srcColorName,
-    $destColorName,
-    $name
+    $destColorName
   );
 
   $selection: map.get($colorShade, "selection");
@@ -201,7 +249,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "selection"
     );
   }
@@ -216,7 +263,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "accordion"
     );
 
@@ -227,7 +273,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "accordion-summary"
       );
     }
@@ -239,7 +284,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "accordion-details"
       );
     }
@@ -254,7 +298,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "badge"
     );
   }
@@ -268,7 +311,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "blockquote"
     );
   }
@@ -282,7 +324,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "breadcrumbs"
     );
 
@@ -293,7 +334,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "breadcrumb"
       );
     }
@@ -304,7 +344,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "breadcrumb-divider"
       );
     }
@@ -319,7 +358,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "button"
     );
   }
@@ -333,7 +371,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "card"
     );
 
@@ -344,7 +381,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "card-header"
       );
     }
@@ -356,7 +392,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "card-body"
       );
     }
@@ -368,7 +403,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "card-footer"
       );
     }
@@ -383,7 +417,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "dialogue"
     );
 
@@ -394,7 +427,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "dialogue-avatar"
       );
     }
@@ -406,7 +438,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "dialogue-name"
       );
     }
@@ -418,7 +449,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "dialogue-message"
       );
     }
@@ -433,7 +463,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "figure"
     );
 
@@ -444,7 +473,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "figure-content"
       );
 
@@ -455,7 +483,6 @@
           $lightnessOffset,
           $srcColorName,
           $destColorName,
-          $name,
           "figure-content-selection"
         );
       }
@@ -468,7 +495,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "figure-caption"
       );
 
@@ -479,7 +505,6 @@
           $lightnessOffset,
           $srcColorName,
           $destColorName,
-          $name,
           "figure-caption-selection"
         );
       }
@@ -495,7 +520,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "footer"
     );
   }
@@ -509,7 +533,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "header"
     );
   }
@@ -523,7 +546,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "input"
     );
   }
@@ -537,7 +559,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "label"
     );
   }
@@ -551,7 +572,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "link"
     );
   }
@@ -565,7 +585,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "loader"
     );
   }
@@ -579,7 +598,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "main"
     );
   }
@@ -593,7 +611,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "message"
     );
 
@@ -604,7 +621,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "message-header"
       );
     }
@@ -616,7 +632,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "message-body"
       );
     }
@@ -631,7 +646,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "nav"
     );
     $navMenu: map.get($nav, "navMenu");
@@ -641,7 +655,6 @@
         $lightnessOffset,
         $srcColorName,
         $destColorName,
-        $name,
         "nav-menu"
       );
       $navMenuItem: map.get($navMenu, "navMenuItem");
@@ -651,7 +664,6 @@
           $lightnessOffset,
           $srcColorName,
           $destColorName,
-          $name,
           "nav-menu-item"
         );
       }
@@ -667,7 +679,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "progress"
     );
   }
@@ -685,7 +696,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "dot"
     );
   }
@@ -699,7 +709,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "gingham"
     );
   }
@@ -713,7 +722,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "rhombus"
     );
   }
@@ -727,7 +735,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "stripe"
     );
   }
@@ -741,7 +748,6 @@
       $lightnessOffset,
       $srcColorName,
       $destColorName,
-      $name,
       "zigzag"
     );
   }
@@ -750,38 +756,30 @@
   //#endregion backgrounds
 }
 
-@mixin setColorShades($colorShades) {
-  @each $colorShade in $colorShades {
-    $name: map.get($colorShade, "name");
+@mixin setColorShade($colorShade) {
+  @include setActualColorShade($colorShade, 0, "gray", "default");
 
-    @include setColorShade($colorShade, 0, "gray", "default", $name);
+  @if (not variables.$is-skelton) {
+    @each $color in variables.$colors {
+      $colorName: map.get($color, "name");
+      @include setActualColorShade($colorShade, 0, $colorName, $colorName);
+    }
 
-    @if (not variables.$is-skelton) {
-      @each $color in variables.$colors {
-        $colorName: map.get($color, "name");
-        @include setColorShade($colorShade, 0, $colorName, $colorName, $name);
-      }
-
-      @each $semanticColor in variables.$semanticColors {
-        $semanticColorName: map.get($semanticColor, "name");
-        $semanticColorColorName: map.get($semanticColor, "colorName");
-        $semanticColorLightnessOffset: map.get(
-          $semanticColor,
-          "lightnessOffset"
+    @each $semanticColor in variables.$semanticColors {
+      $semanticColorName: map.get($semanticColor, "name");
+      $semanticColorColorName: map.get($semanticColor, "colorName");
+      $semanticColorLightnessOffset: map.get($semanticColor, "lightnessOffset");
+      $color: functions.getColorFromColors(
+        variables.$colors,
+        $semanticColorColorName
+      );
+      @if ($color != null) {
+        @include setActualColorShade(
+          $colorShade,
+          $semanticColorLightnessOffset,
+          $semanticColorColorName,
+          $semanticColorName
         );
-        $color: functions.getColorFromColors(
-          variables.$colors,
-          $semanticColorColorName
-        );
-        @if ($color != null) {
-          @include setColorShade(
-            $colorShade,
-            $semanticColorLightnessOffset,
-            $semanticColorColorName,
-            $semanticColorName,
-            $name
-          );
-        }
       }
     }
   }
@@ -858,25 +856,76 @@
       @include setColorVariables($color);
     }
   }
-  @include setColorShades(variables.$colorShades);
+
+  --#{variables.$prefix}color-lightness-offset-focus-fore: #{variables.$color-lightness-offset-focus-fore};
+  --#{variables.$prefix}color-lightness-offset-focus-back: #{variables.$color-lightness-offset-focus-back};
+  --#{variables.$prefix}color-lightness-offset-focus-border: #{variables.$color-lightness-offset-focus-border};
+
+  --#{variables.$prefix}color-lightness-offset-hover-fore: #{variables.$color-lightness-offset-hover-fore};
+  --#{variables.$prefix}color-lightness-offset-hover-back: #{variables.$color-lightness-offset-hover-back};
+  --#{variables.$prefix}color-lightness-offset-hover-border: #{variables.$color-lightness-offset-hover-border};
+
+  --#{variables.$prefix}color-lightness-offset-active-fore: #{variables.$color-lightness-offset-active-fore};
+  --#{variables.$prefix}color-lightness-offset-active-back: #{variables.$color-lightness-offset-active-back};
+  --#{variables.$prefix}color-lightness-offset-active-border: #{variables.$color-lightness-offset-active-border};
+
+  --#{variables.$prefix}color-lightness-offset-visited-fore: #{variables.$color-lightness-offset-visited-fore};
+  --#{variables.$prefix}color-lightness-offset-visited-back: #{variables.$color-lightness-offset-visited-back};
+  --#{variables.$prefix}color-lightness-offset-visited-border: #{variables.$color-lightness-offset-visited-border};
+
+  @include setColorShade(variables.$colorShade);
+}
+
+@mixin colorSchemeLight() {
+  color-scheme: light;
+  //#region color-lightness-offset
+
+  //#region selection
+  --#{variables.$prefix}color-lightness-offset-selection-fore: #{variables.$color-light-lightness-offset-selection-fore};
+  --#{variables.$prefix}color-lightness-offset-selection-back: #{variables.$color-light-lightness-offset-selection-back};
+  //#region selection
+
+  //#region disabled
+  --#{variables.$prefix}color-lightness-offset-disabled-fore: #{variables.$color-light-lightness-offset-disabled-fore};
+  --#{variables.$prefix}color-lightness-offset-disabled-back: #{variables.$color-light-lightness-offset-disabled-back};
+  //#endregion disabled
+
+  //#endregion color-lightness-offset
+}
+
+@mixin colorSchemeDark() {
+  color-scheme: dark;
+  //#region color-lightness-offset
+
+  //#region selection
+  --#{variables.$prefix}color-lightness-offset-selection-fore: #{variables.$color-dark-lightness-offset-selection-fore};
+  --#{variables.$prefix}color-lightness-offset-selection-back: #{variables.$color-dark-lightness-offset-selection-back};
+  //#region selection
+
+  //#region disabled
+  --#{variables.$prefix}color-lightness-offset-disabled-fore: #{variables.$color-dark-lightness-offset-disabled-fore};
+  --#{variables.$prefix}color-lightness-offset-disabled-back: #{variables.$color-dark-lightness-offset-disabled-back};
+  //#endregion disabled
+
+  //#endregion color-lightness-offset
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    color-scheme: light;
+    @include colorSchemeLight();
   }
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    color-scheme: dark;
+    @include colorSchemeDark();
   }
 }
 
 [data-color-scheme="light"] {
-  color-scheme: light;
+  @include colorSchemeLight();
 }
 
 [data-color-scheme="dark"] {
-  color-scheme: dark;
+  @include colorSchemeDark();
 }

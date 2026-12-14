@@ -1,0 +1,9 @@
+@use "sass:map";
+@use "../variables/index.scss" as variables;
+@use "../mixins/index.scss" as mixins;
+
+:where(.code) {
+  @include mixins.element();
+  font-family: var(--#{variables.$prefix}font-family-code);
+  font-size: var(--#{variables.$prefix}font-size-normal);
+}

@@ -28,6 +28,7 @@
     color: var(--#{variables.$prefix}progress-color-fore);
     height: 1rem;
     position: relative;
+    vertical-align: baseline;
     &::before {
       content: "";
       position: absolute;

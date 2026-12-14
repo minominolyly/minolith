@@ -1,0 +1,9 @@
+@use "sass:map";
+@use "../variables/index.scss" as variables;
+@use "../mixins/index.scss" as mixins;
+
+:where(.insert) {
+  @include mixins.element();
+  color: var(--#{variables.$prefix}color-green-fore);
+  background-color: var(--#{variables.$prefix}color-green-back);
+}

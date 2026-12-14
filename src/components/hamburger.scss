@@ -16,7 +16,9 @@
   --#{variables.$prefix}hamburger-line-height: 0.2rem;
 
   @include mixins.element();
+  background-color: transparent;
   color: var(--#{variables.$prefix}hamburger-color-fore);
+  border-color: transparent;
   border-radius: 0.25rem;
   cursor: pointer;
   display: inline-block;

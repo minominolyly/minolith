@@ -7,7 +7,7 @@
     <meta name="description" content="" />
     <meta name="robots" content="noindex,nofollow" />
     <meta name="format-detection" content="email=no,telephone=no,address=no" />
-    <!-- <link
+    <link
       rel="stylesheet"
       type="text/css"
       media="all"
@@ -18,8 +18,8 @@
       type="text/css"
       media="all"
       href="https://unpkg.com/minolith/dist/css/minolith-utilities.min.css"
-    /> -->
-    <link
+    />
+    <!-- <link
       rel="stylesheet"
       type="text/css"
       media="all"
@@ -30,7 +30,7 @@
       type="text/css"
       media="all"
       href="../dist/css/minolith-utilities.css"
-    />
+    /> -->
     <link href="https://unpkg.com/prismjs/themes/prism.css" rel="stylesheet" />
   </head>
   <body class="tabula">
@@ -344,9 +344,7 @@
           </details>
         </section>
         <section class="py-0.5rem">
-          <div class="py-0.5rem">
-            plain text.
-          </div>
+          <div class="py-0.5rem">plain text.</div>
         </section>
         <section class="py-0.5rem">
           <details class="accordion">
@@ -657,6 +655,119 @@
           <details class="accordion">
             <summary class="accordion-summary">components</summary>
             <div class="accordion-details">
+              <section class="py-0.5rem" name="abbreviation">
+                <details class="accordion">
+                  <summary class="accordion-summary">.abbreviation</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      <abbr
+                        class="abbreviation"
+                        title="HyperText Markup Language"
+                        >HTML</abbr
+                      >
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="accordion-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.accordion colors</summary>
+                  <div class="accordion-details">
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-gray">
+                          <summary class="accordion-summary">.is-gray</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-red">
+                          <summary class="accordion-summary">.is-red</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-coral">
+                          <summary class="accordion-summary">.is-coral</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-orange">
+                          <summary class="accordion-summary">
+                            .is-orange
+                          </summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-yellow">
+                          <summary class="accordion-summary">
+                            .is-yellow
+                          </summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-lime">
+                          <summary class="accordion-summary">.is-lime</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-green">
+                          <summary class="accordion-summary">.is-green</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-cyan">
+                          <summary class="accordion-summary">.is-cyan</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-blue">
+                          <summary class="accordion-summary">.is-blue</summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-violet">
+                          <summary class="accordion-summary">
+                            .is-violet
+                          </summary>
+                        </details>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <details class="accordion is-magenta">
+                          <summary class="accordion-summary">
+                            .is-magenta
+                          </summary>
+                        </details>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem">
+                <details class="accordion">
+                  <summary class="accordion-summary">accordion-summary</summary>
+                  <div class="accordion-details">accordion-details</div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="article">
+                <details class="accordion">
+                  <summary class="accordion-summary">.article</summary>
+                  <div class="accordion-details">
+                    <article class="article">
+                      <h3 class="heading-3">.article</h3>
+                      <p class="paragraph">Article content</p>
+                    </article>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="aside">
+                <details class="accordion">
+                  <summary class="accordion-summary">.aside</summary>
+                  <div class="accordion-details">
+                    <aside class="aside">
+                      <p class="paragraph">Additional information</p>
+                    </aside>
+                  </div>
+                </details>
+              </section>
               <section class="py-0.5rem" name="badge">
                 <details class="accordion">
                   <summary class="accordion-summary">.badge</summary>
@@ -670,9 +781,7 @@
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
-                            <span class="badge is-small"
-                              >.badge .is-small</span
-                            >
+                            <span class="badge is-small">.badge .is-small</span>
                           </div>
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
@@ -691,12 +800,23 @@
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
-                            <span class="badge is-gray is-clickable">.badge .is-gray .is-clickable</span>
+                            <span class="badge is-gray is-clickable"
+                              >.badge .is-gray .is-clickable</span
+                            >
                           </div>
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
-                            <span class="badge is-red is-clickable">.badge .is-red .is-clickable</span>
+                            <span class="badge is-red is-clickable"
+                              >.badge .is-red .is-clickable</span
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <span class="badge is-coral is-clickable"
+                              >.badge .is-coral .is-clickable</span
+                            >
                           </div>
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
@@ -715,17 +835,30 @@
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
-                            <span class="badge is-green is-clickable">.badge .is-green .is-clickable</span>
+                            <span class="badge is-lime is-clickable"
+                              >.badge .is-lime .is-clickable</span
+                            >
                           </div>
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
-                            <span class="badge is-cyan is-clickable">.badge .is-cyan .is-clickable</span>
+                            <span class="badge is-green is-clickable"
+                              >.badge .is-green .is-clickable</span
+                            >
                           </div>
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
-                            <span class="badge is-blue is-clickable">.badge .is-blue .is-clickable</span>
+                            <span class="badge is-cyan is-clickable"
+                              >.badge .is-cyan .is-clickable</span
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <span class="badge is-blue is-clickable"
+                              >.badge .is-blue .is-clickable</span
+                            >
                           </div>
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
@@ -744,6 +877,33 @@
                         </div>
                       </div>
                     </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="bidirectional-isolation">
+                <details class="accordion">
+                  <summary class="accordion-summary">
+                    .bidirectional-isolation
+                  </summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      Product:
+                      <span class="bidirectional-isolation">ABC-123</span>
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="bidirectional-override">
+                <details class="accordion">
+                  <summary class="accordion-summary">
+                    .bidirectional-override
+                  </summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      <bdo class="bidirectional-override" dir="rtl"
+                        >right to left</bdo
+                      >
+                    </p>
                   </div>
                 </details>
               </section>
@@ -829,6 +989,13 @@
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
+                            <blockquote class="blockquote is-coral">
+                              <p class="paragraph">.blockquote .is-coral</p>
+                            </blockquote>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
                             <blockquote class="blockquote is-orange">
                               <p class="paragraph">.blockquote .is-orange</p>
                             </blockquote>
@@ -838,6 +1005,13 @@
                           <div class="p-0.5rem">
                             <blockquote class="blockquote is-yellow">
                               <p class="paragraph">.blockquote .is-yellow</p>
+                            </blockquote>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <blockquote class="blockquote is-lime">
+                              <p class="paragraph">.blockquote .is-lime</p>
                             </blockquote>
                           </div>
                         </div>
@@ -934,6 +1108,20 @@
                               aria-label="breadcrumb"
                               class="breadcrumbs-nav"
                             >
+                              <ul class="breadcrumbs is-coral">
+                                <li class="breadcrumb">.breadcrumbs</li>
+                                <li class="breadcrumb">.breadcrumb</li>
+                                <li class="breadcrumb">.is-coral</li>
+                              </ul>
+                            </nav>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <nav
+                              aria-label="breadcrumb"
+                              class="breadcrumbs-nav"
+                            >
                               <ul class="breadcrumbs is-orange">
                                 <li class="breadcrumb">.breadcrumbs</li>
                                 <li class="breadcrumb">.breadcrumb</li>
@@ -952,6 +1140,20 @@
                                 <li class="breadcrumb">.breadcrumbs</li>
                                 <li class="breadcrumb">.breadcrumb</li>
                                 <li class="breadcrumb">.is-yellow</li>
+                              </ul>
+                            </nav>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <nav
+                              aria-label="breadcrumb"
+                              class="breadcrumbs-nav"
+                            >
+                              <ul class="breadcrumbs is-lime">
+                                <li class="breadcrumb">.breadcrumbs</li>
+                                <li class="breadcrumb">.breadcrumb</li>
+                                <li class="breadcrumb">.is-lime</li>
                               </ul>
                             </nav>
                           </div>
@@ -1065,6 +1267,13 @@
                         </div>
                         <div class="column-3 is-small-6 is-xsmall-12">
                           <div class="p-0.5rem">
+                            <button class="button is-coral">
+                              .button .is-coral
+                            </button>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
                             <button class="button is-orange">
                               .button .is-orange
                             </button>
@@ -1074,6 +1283,13 @@
                           <div class="p-0.5rem">
                             <button class="button is-yellow">
                               .button .is-yellow
+                            </button>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <button class="button is-lime">
+                              .button .is-lime
                             </button>
                           </div>
                         </div>
@@ -1117,6 +1333,16 @@
                   </div>
                 </details>
               </section>
+              <section class="py-0.5rem" name="canvas">
+                <details class="accordion">
+                  <summary class="accordion-summary">.canvas</summary>
+                  <div class="accordion-details">
+                    <canvas class="canvas" width="300" height="150">
+                      Canvas fallback text
+                    </canvas>
+                  </div>
+                </details>
+              </section>
               <section class="py-0.5rem" name="card">
                 <details class="accordion">
                   <summary class="accordion-summary">.card</summary>
@@ -1125,13 +1351,14 @@
                       <div class="card">
                         <div class="card-header">.card</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1141,13 +1368,14 @@
                       <div class="card is-gray">
                         <div class="card-header">.card . is-gray</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1157,13 +1385,14 @@
                       <div class="card is-red">
                         <div class="card-header">.card .is-red</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1173,13 +1402,14 @@
                       <div class="card is-coral">
                         <div class="card-header">.card .is-coral</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1189,13 +1419,14 @@
                       <div class="card is-orange">
                         <div class="card-header">.card .is-orange</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1205,13 +1436,14 @@
                       <div class="card is-yellow">
                         <div class="card-header">.card .is-yellow</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1221,13 +1453,14 @@
                       <div class="card is-lime">
                         <div class="card-header">.card .is-lime</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1237,13 +1470,14 @@
                       <div class="card is-green">
                         <div class="card-header">.card .is-green</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1253,13 +1487,14 @@
                       <div class="card is-cyan">
                         <div class="card-header">.card .is-cyan</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1269,13 +1504,14 @@
                       <div class="card is-blue">
                         <div class="card-header">.card .is-blue</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1285,13 +1521,14 @@
                       <div class="card is-violet">
                         <div class="card-header">.card .is-violet</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
@@ -1301,18 +1538,59 @@
                       <div class="card is-magenta">
                         <div class="card-header">.card .is-magenta</div>
                         <div class="card-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
                           deserunt mollit anim id est laborum.
                         </div>
                         <div class="card-footer">footer</div>
                       </div>
                     </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="cite">
+                <details class="accordion">
+                  <summary class="accordion-summary">.cite</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      Source: <cite class="cite">A cited work</cite>
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="code">
+                <details class="accordion">
+                  <summary class="accordion-summary">.code</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      Run <code class="code">npm run build</code>
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="definition">
+                <details class="accordion">
+                  <summary class="accordion-summary">.definition</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      <dfn class="definition">Definition</dfn> of a term.
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="delete">
+                <details class="accordion">
+                  <summary class="accordion-summary">.delete</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      <del class="delete">Removed text</del>
+                    </p>
                   </div>
                 </details>
               </section>
@@ -1385,9 +1663,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left
@@ -1406,9 +1682,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-gray
@@ -1427,9 +1701,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-red
@@ -1448,9 +1720,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-coral
@@ -1469,9 +1739,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-orange
@@ -1490,9 +1758,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-yellow
@@ -1511,9 +1777,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-lime
@@ -1532,9 +1796,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-green
@@ -1553,9 +1815,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-cyan
@@ -1574,9 +1834,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-blue
@@ -1595,9 +1853,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-violet
@@ -1616,9 +1872,7 @@
                           />
                         </div>
                         <div class="dialogue-content-container">
-                          <div class="dialogue-name">
-                            .dialogue
-                          </div>
+                          <div class="dialogue-name">.dialogue</div>
                           <div class="dialogue-message">
                             <div class="dialogue-message-inner">
                               .dialogue .is-left .is-magenta
@@ -1629,732 +1883,6 @@
                     </div>
                   </div>
                 </details>
-              </section>
-              <section class="py-0.5rem" name="figure">
-                <details class="accordion">
-                  <summary class="accordion-summary">.figure</summary>
-                  <div class="accordion-details">
-                    <div class="py-0.5rem">
-                      <div class="columns">
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <figure class="figure">
-                              <div class="figure-content">
-                                <img
-                                  class="image"
-                                  src="images/avatar.png"
-                                  alt="avatar"
-                                />
-                              </div>
-                              <figcaption class="figure-caption">
-                                .figure
-                              </figcaption>
-                            </figure>
-                          </div>
-                        </div>
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <figure class="figure">
-                              <figcaption class="figure-caption">
-                                .figure
-                              </figcaption>
-                              <div class="figure-content">
-                                this is figure
-                              </div>
-                            </figure>
-                          </div>
-                        </div>
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <figure class="figure is-red">
-                              <div class="figure-content">
-                                <img
-                                  class="image"
-                                  src="images/avatar.png"
-                                  alt="avatar"
-                                />
-                              </div>
-                              <figcaption class="figure-caption">
-                                .figure .is-red
-                              </figcaption>
-                            </figure>
-                          </div>
-                        </div>
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <figure class="figure is-coral">
-                              <div class="figure-content">
-                                <img
-                                  class="image"
-                                  src="images/avatar.png"
-                                  alt="avatar"
-                                />
-                              </div>
-                              <figcaption class="figure-caption">
-                                .figure .is-coral
-                              </figcaption>
-                            </figure>
-                          </div>
-                        </div>
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <figure class="figure is-orange">
-                              <div class="figure-content">
-                                <img
-                                  class="image"
-                                  src="images/avatar.png"
-                                  alt="avatar"
-                                />
-                              </div>
-                              <figcaption class="figure-caption">
-                                .figure .is-orange
-                              </figcaption>
-                            </figure>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem" name="heading">
-                <details class="accordion">
-                  <summary class="accordion-summary">.heading</summary>
-                  <div class="accordion-details">
-                    <h1 class="heading-1">.heading-1</h1>
-                    <h2 class="heading-2">.heading-2</h2>
-                    <h3 class="heading-3">.heading-3</h3>
-                    <h4 class="heading-4">.heading-4</h4>
-                    <h5 class="heading-5">.heading-5</h5>
-                    <h6 class="heading-6">.heading-6</h6>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem" name="link">
-                <details class="accordion">
-                  <summary class="accordion-summary">.link</summary>
-                  <div class="accordion-details">
-                    <div>
-                      <div class="columns">
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link">.link</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link" disabled>.link [disabled]</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-gray">.link .is-gray</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-red">.link .is-red</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-orange">.link .is-orange</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-yellow">.link .is-yellow</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-green">.link .is-green</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-cyan">.link .is-cyan</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-blue">.link .is-blue</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-violet">.link .is-violet</a>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <a class="link is-magenta">.link .is-magenta</a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem" name="label">
-                <details class="accordion">
-                  <summary class="accordion-summary">.label</summary>
-                  <div class="accordion-details">
-                    <div>
-                      <div class="columns">
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label">.label</label>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-gray">.label .is-gray</label>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-red">.label .is-red</label>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-orange"
-                              >.label .is-orange</label
-                            >
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-yellow"
-                              >.label .is-yellow</label
-                            >
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-green"
-                              >.label .is-green</label
-                            >
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-cyan">.label .is-cyan</label>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-blue">.label .is-blue</label>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-violet"
-                              >.label .is-violet</label
-                            >
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <label class="label is-magenta"
-                              >.label .is-magenta</label
-                            >
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem" name="list">
-                <details class="accordion">
-                  <summary class="accordion-summary">.list</summary>
-                  <div class="accordion-details">
-                    <div class="py-0.5rem">
-                      <div class="columns">
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <ol class="ordered-list">
-                              <li class="ordered-list-item">
-                                .ordered-list-item
-                              </li>
-                              <li class="ordered-list-item">
-                                .ordered-list-item
-                              </li>
-                            </ol>
-                          </div>
-                        </div>
-                        <div class="column">
-                          <div class="p-0.5rem">
-                            <ul class="unordered-list">
-                              <li class="unordered-list-item">
-                                .unordered-list-item
-                              </li>
-                              <li class="unordered-list-item">
-                                .unordered-list-item
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem">
-                <details class="accordion">
-                  <summary class="accordion-summary">.input</summary>
-                  <div class="accordion-details">
-                    <div>
-                      <div class="columns">
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input
-                              type="text"
-                              class="input"
-                              placeholder=".input text"
-                            />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <textarea
-                              class="input"
-                              placeholder=".input textarea"
-                            ></textarea>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input
-                              type="password"
-                              class="input"
-                              placeholder=".input password"
-                            />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input type="date" class="input" />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input type="time" class="input" />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input type="datetime-local" class="input" />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input type="color" class="input" />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input
-                              id="checkbox"
-                              type="checkbox"
-                              class="input"
-                            />
-                            <label for="checkbox">.input checkbox</label>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input id="radio" type="radio" class="input" />
-                            <label for="radio">.input radio</label>
-                          </div>
-                        </div>
-                        <div class="column-6 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input type="file" class="input" />
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <input type="range" class="input" />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem">
-                <details class="accordion">
-                  <summary class="accordion-summary">.loader</summary>
-                  <div class="accordion-details">
-                    <div>
-                      <div class="columns">
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-large"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-xlarge"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-xxlarge"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-xxxlarge"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-xxxxlarge"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-xxxxxlarge"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-gray"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-red"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-orange"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-yellow"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-green"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-cyan"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-blue"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-violet"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="loader is-magenta"></div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem" name="progress">
-                <details class="accordion">
-                  <summary class="accordion-summary">.progress</summary>
-                  <div class="accordion-details">
-                    <div>
-                      <div class="columns">
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-gray is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-red is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-orange is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-yellow is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-green is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-cyan is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-blue is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-violet is-50percent"></div>
-                          </div>
-                        </div>
-                        <div class="column-3 is-small-6 is-xsmall-12">
-                          <div class="p-0.5rem">
-                            <div class="progress is-magenta is-50percent"></div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem" name="message">
-                <details class="accordion">
-                  <summary class="accordion-summary">.message</summary>
-                  <div class="accordion-details">
-                    <div class="py-0.5rem">
-                      <div class="message">
-                        <div class="message-header">.message</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-gray">
-                        <div class="message-header">.message .is-gray</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-red">
-                        <div class="message-header">.message .is-red</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-coral">
-                        <div class="message-header">.message .is-coral</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-orange">
-                        <div class="message-header">.message .is-orange</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-yellow">
-                        <div class="message-header">.message .is-yellow</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-lime">
-                        <div class="message-header">.message .is-lime</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-green">
-                        <div class="message-header">.message .is-green</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-cyan">
-                        <div class="message-header">.message .is-cyan</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-blue">
-                        <div class="message-header">.message .is-blue</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-violet">
-                        <div class="message-header">.message .is-violet</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                    <div class="py-0.5rem">
-                      <div class="message is-magenta">
-                        <div class="message-header">.message .is-magenta</div>
-                        <div class="message-body">
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                          do eiusmod tempor incididunt ut labore et dolore magna
-                          aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                          ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                          Duis aute irure dolor in reprehenderit in voluptate velit
-                          esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                          occaecat cupidatat non proident, sunt in culpa qui officia
-                          deserunt mollit anim id est laborum.
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </details>
-              </section>
-              <section class="py-0.5rem">
-                <button class="button" onclick="toggleModal()">
-                  modal open
-                </button>
-                <dialog class="modal">
-                  <div class="modal-content">
-                    <div class="container">
-                      <div class="py-0.5rem">
-                        <div class="message">
-                          <div class="message-header">.message</div>
-                          <div class="message-body">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing
-                            elit, sed do eiusmod tempor incididunt ut labore et
-                            dolore magna aliqua. Ut enim ad minim veniam, quis
-                            nostrud exercitation ullamco laboris nisi ut aliquip
-                            ex ea commodo consequat. Duis aute irure dolor in
-                            reprehenderit in voluptate velit esse cillum dolore
-                            eu fugiat nulla pariatur. Excepteur sint occaecat
-                            cupidatat non proident, sunt in culpa qui officia
-                            deserunt mollit anim id est laborum.
-                          </div>
-                        </div>
-                      </div>
-                      <div class="py-0.5rem centering">
-                        <button class="button" onclick="toggleModal()">
-                          modal close
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </dialog>
               </section>
               <section class="py-0.5rem">
                 <details class="accordion">
@@ -2541,14 +2069,1500 @@
                   </div>
                 </details>
               </section>
-              <section class="py-0.5rem">
+              <section class="py-0.5rem" name="div">
                 <details class="accordion">
-                  <summary class="accordion-summary">accordion-summary</summary>
-                  <div class="accordion-details">accordion-details</div>
+                  <summary class="accordion-summary">.div</summary>
+                  <div class="accordion-details">
+                    <div class="div">.div</div>
+                  </div>
                 </details>
               </section>
-            </div>
-          </details>
+              <section class="py-0.5rem" name="fieldset">
+                <details class="accordion">
+                  <summary class="accordion-summary">.fieldset</summary>
+                  <div class="accordion-details">
+                    <div class="py-0.5rem">
+                      <div class="columns">
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset">
+                              <legend class="fieldset-legend">.fieldset</legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset">
+                              <legend class="fieldset-legend">.fieldset</legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-red">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-red
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-coral">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-coral
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-orange">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-orange
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-yellow">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-yellow
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-lime">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-lime
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-green">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-green
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <fieldset class="fieldset is-cyan">
+                              <legend class="fieldset-legend">
+                                .fieldset .is-cyan
+                              </legend>
+                              <div class="fieldset-content"></div>
+                            </fieldset>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="figure">
+                <details class="accordion">
+                  <summary class="accordion-summary">.figure</summary>
+                  <div class="accordion-details">
+                    <div class="py-0.5rem">
+                      <div class="columns">
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure">
+                              <div class="figure-content">
+                                <img
+                                  class="image"
+                                  src="images/avatar.png"
+                                  alt="avatar"
+                                />
+                              </div>
+                              <figcaption class="figure-caption">
+                                .figure
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure">
+                              <figcaption class="figure-caption">
+                                .figure
+                              </figcaption>
+                              <div class="figure-content">this is figure</div>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-red">
+                              <div class="figure-content">
+                                <img
+                                  class="image"
+                                  src="images/avatar.png"
+                                  alt="avatar"
+                                />
+                              </div>
+                              <figcaption class="figure-caption">
+                                .figure .is-red
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-coral">
+                              <div class="figure-content">
+                                <img
+                                  class="image"
+                                  src="images/avatar.png"
+                                  alt="avatar"
+                                />
+                              </div>
+                              <figcaption class="figure-caption">
+                                .figure .is-coral
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-orange">
+                              <div class="figure-content">
+                                <img
+                                  class="image"
+                                  src="images/avatar.png"
+                                  alt="avatar"
+                                />
+                              </div>
+                              <figcaption class="figure-caption">
+                                .figure .is-orange
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-gray">
+                              <figcaption class="figure-caption">
+                                .figure .is-gray
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-yellow">
+                              <figcaption class="figure-caption">
+                                .figure .is-yellow
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-lime">
+                              <figcaption class="figure-caption">
+                                .figure .is-lime
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-green">
+                              <figcaption class="figure-caption">
+                                .figure .is-green
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-cyan">
+                              <figcaption class="figure-caption">
+                                .figure .is-cyan
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-blue">
+                              <figcaption class="figure-caption">
+                                .figure .is-blue
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-violet">
+                              <figcaption class="figure-caption">
+                                .figure .is-violet
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <figure class="figure is-magenta">
+                              <figcaption class="figure-caption">
+                                .figure .is-magenta
+                              </figcaption>
+                            </figure>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="footer-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.footer colors</summary>
+                  <div class="accordion-details">
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-gray">.is-gray</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-red">.is-red</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-coral">.is-coral</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-orange">.is-orange</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-yellow">.is-yellow</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-lime">.is-lime</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-green">.is-green</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-cyan">.is-cyan</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-blue">.is-blue</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-violet">.is-violet</footer>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <footer class="footer is-magenta">.is-magenta</footer>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="form">
+                <details class="accordion">
+                  <summary class="accordion-summary">.form</summary>
+                  <div class="accordion-details">
+                    <form class="form">
+                      <label class="label" for="form-example">Name</label>
+                      <input
+                        class="input"
+                        id="form-example"
+                        name="name"
+                        type="text"
+                        value="Example"
+                      />
+                      <button class="button" type="button">Submit</button>
+                    </form>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="hamburger-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.hamburger colors</summary>
+                  <div class="accordion-details">
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-gray"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-red"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-coral"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-orange"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-yellow"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-lime"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-green"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-cyan"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-blue"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-violet"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <button
+                          class="hamburger is-magenta"
+                          type="button"
+                          aria-label="Menu"
+                        >
+                          <span class="crown"></span
+                          ><span class="upperpatty" aria-hidden="true"></span
+                          ><span class="club" aria-hidden="true"></span
+                          ><span class="lowerpatty" aria-hidden="true"></span
+                          ><span class="heel"></span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="header-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.header colors</summary>
+                  <div class="accordion-details">
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-gray">.is-gray</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-red">.is-red</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-coral">.is-coral</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-orange">.is-orange</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-yellow">.is-yellow</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-lime">.is-lime</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-green">.is-green</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-cyan">.is-cyan</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-blue">.is-blue</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-violet">.is-violet</header>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <header class="header is-magenta">.is-magenta</header>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="heading">
+                <details class="accordion">
+                  <summary class="accordion-summary">.heading</summary>
+                  <div class="accordion-details">
+                    <h1 class="heading-1">.heading-1</h1>
+                    <h2 class="heading-2">.heading-2</h2>
+                    <h3 class="heading-3">.heading-3</h3>
+                    <h4 class="heading-4">.heading-4</h4>
+                    <h5 class="heading-5">.heading-5</h5>
+                    <h6 class="heading-6">.heading-6</h6>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="iframe">
+                <details class="accordion">
+                  <summary class="accordion-summary">.iframe</summary>
+                  <div class="accordion-details">
+                    <iframe
+                      class="iframe"
+                      title="Embedded content"
+                      srcdoc="Embedded content"
+                    ></iframe>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem">
+                <details class="accordion">
+                  <summary class="accordion-summary">.input</summary>
+                  <div class="accordion-details">
+                    <div>
+                      <div class="columns">
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input
+                              type="text"
+                              class="input"
+                              placeholder=".input text"
+                            />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <textarea
+                              class="input"
+                              placeholder=".input textarea"
+                            ></textarea>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input
+                              type="password"
+                              class="input"
+                              placeholder=".input password"
+                            />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input type="date" class="input" />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input type="time" class="input" />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input type="datetime-local" class="input" />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input type="color" class="input" />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input
+                              id="checkbox"
+                              type="checkbox"
+                              class="input"
+                            />
+                            <label for="checkbox">.input checkbox</label>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input id="radio" type="radio" class="input" />
+                            <label for="radio">.input radio</label>
+                          </div>
+                        </div>
+                        <div class="column-6 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input type="file" class="input" />
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <input type="range" class="input" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="input-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.input colors</summary>
+                  <div class="accordion-details">
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-gray" value=".is-gray" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-red" value=".is-red" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-coral" value=".is-coral" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-orange" value=".is-orange" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-yellow" value=".is-yellow" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-lime" value=".is-lime" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-green" value=".is-green" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-cyan" value=".is-cyan" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-blue" value=".is-blue" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-violet" value=".is-violet" />
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <input class="input is-magenta" value=".is-magenta" />
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="insert">
+                <details class="accordion">
+                  <summary class="accordion-summary">.insert</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      <ins class="insert">Added text</ins>
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="label">
+                <details class="accordion">
+                  <summary class="accordion-summary">.label</summary>
+                  <div class="accordion-details">
+                    <div>
+                      <div class="columns">
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label">.label</label>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-gray">.label .is-gray</label>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-red">.label .is-red</label>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-orange"
+                              >.label .is-orange</label
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-yellow"
+                              >.label .is-yellow</label
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-green"
+                              >.label .is-green</label
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-cyan">.label .is-cyan</label>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-blue">.label .is-blue</label>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-violet"
+                              >.label .is-violet</label
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-magenta"
+                              >.label .is-magenta</label
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-coral"
+                              >.label .is-coral</label
+                            >
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <label class="label is-lime">.label .is-lime</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="link">
+                <details class="accordion">
+                  <summary class="accordion-summary">.link</summary>
+                  <div class="accordion-details">
+                    <div>
+                      <div class="columns">
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link">.link</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link" disabled>.link [disabled]</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-gray">.link .is-gray</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-red">.link .is-red</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-orange">.link .is-orange</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-yellow">.link .is-yellow</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-green">.link .is-green</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-cyan">.link .is-cyan</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-blue">.link .is-blue</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-violet">.link .is-violet</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-magenta">.link .is-magenta</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-coral">.link .is-coral</a>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <a class="link is-lime">.link .is-lime</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="list">
+                <details class="accordion">
+                  <summary class="accordion-summary">.list</summary>
+                  <div class="accordion-details">
+                    <div class="py-0.5rem">
+                      <div class="columns">
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <ul class="list">
+                              <li class="list-item">.list-item</li>
+                              <li class="list-item">.list-item</li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <ol class="ordered-list">
+                              <li class="ordered-list-item">
+                                .ordered-list-item
+                                <ol class="ordered-list">
+                                  <li class="ordered-list-item">
+                                    .ordered-list-item
+                                  </li>
+                                  <li class="ordered-list-item">
+                                    .ordered-list-item
+                                  </li>
+                                </ol>
+                              </li>
+                              <li class="ordered-list-item">
+                                .ordered-list-item
+                              </li>
+                            </ol>
+                          </div>
+                        </div>
+                        <div class="column">
+                          <div class="p-0.5rem">
+                            <ul class="unordered-list">
+                              <li class="unordered-list-item">
+                                .unordered-list-item
+                                <ul class="unordered-list">
+                                  <li class="unordered-list-item">
+                                    .unordered-list-item
+                                  </li>
+                                  <li class="unordered-list-item">
+                                    .unordered-list-item
+                                  </li>
+                                </ul>
+                              </li>
+                              <li class="unordered-list-item">
+                                .unordered-list-item
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem">
+                <details class="accordion">
+                  <summary class="accordion-summary">.loader</summary>
+                  <div class="accordion-details">
+                    <div>
+                      <div class="columns">
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-large"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-xlarge"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-xxlarge"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-xxxlarge"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-xxxxlarge"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-xxxxxlarge"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-gray"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-red"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-orange"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-yellow"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-green"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-cyan"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-blue"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-violet"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-magenta"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-coral"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="loader is-lime"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="message">
+                <details class="accordion">
+                  <summary class="accordion-summary">.message</summary>
+                  <div class="accordion-details">
+                    <div class="py-0.5rem">
+                      <div class="message">
+                        <div class="message-header">.message</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-gray">
+                        <div class="message-header">.message .is-gray</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-red">
+                        <div class="message-header">.message .is-red</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-coral">
+                        <div class="message-header">.message .is-coral</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-orange">
+                        <div class="message-header">.message .is-orange</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-yellow">
+                        <div class="message-header">.message .is-yellow</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-lime">
+                        <div class="message-header">.message .is-lime</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-green">
+                        <div class="message-header">.message .is-green</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-cyan">
+                        <div class="message-header">.message .is-cyan</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-blue">
+                        <div class="message-header">.message .is-blue</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-violet">
+                        <div class="message-header">.message .is-violet</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="py-0.5rem">
+                      <div class="message is-magenta">
+                        <div class="message-header">.message .is-magenta</div>
+                        <div class="message-body">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing
+                          elit, sed do eiusmod tempor incididunt ut labore et
+                          dolore magna aliqua. Ut enim ad minim veniam, quis
+                          nostrud exercitation ullamco laboris nisi ut aliquip
+                          ex ea commodo consequat. Duis aute irure dolor in
+                          reprehenderit in voluptate velit esse cillum dolore eu
+                          fugiat nulla pariatur. Excepteur sint occaecat
+                          cupidatat non proident, sunt in culpa qui officia
+                          deserunt mollit anim id est laborum.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem">
+                <button class="button" onclick="toggleModal()">
+                  modal open
+                </button>
+                <dialog class="modal">
+                  <div class="modal-content">
+                    <div class="container">
+                      <div class="py-0.5rem">
+                        <div class="message">
+                          <div class="message-header">.message</div>
+                          <div class="message-body">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit, sed do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua. Ut enim ad minim veniam, quis
+                            nostrud exercitation ullamco laboris nisi ut aliquip
+                            ex ea commodo consequat. Duis aute irure dolor in
+                            reprehenderit in voluptate velit esse cillum dolore
+                            eu fugiat nulla pariatur. Excepteur sint occaecat
+                            cupidatat non proident, sunt in culpa qui officia
+                            deserunt mollit anim id est laborum.
+                          </div>
+                        </div>
+                      </div>
+                      <div class="py-0.5rem centering">
+                        <button class="button" onclick="toggleModal()">
+                          modal close
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </dialog>
+              </section>
+              <section class="py-0.5rem" name="modal-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.modal colors</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">Apply the selected class to .modal:</p>
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-gray</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-red</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-coral</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-orange</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-yellow</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-lime</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-green</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-cyan</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-blue</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-violet</code>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <code class="code">.modal.is-magenta</code>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="nav-colors">
+                <details class="accordion">
+                  <summary class="accordion-summary">.nav colors</summary>
+                  <div class="accordion-details">
+                    <div class="columns">
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-gray">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-gray</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-red">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-red</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-coral">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-coral</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-orange">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-orange</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-yellow">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-yellow</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-lime">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-lime</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-green">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-green</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-cyan">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-cyan</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-blue">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-blue</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-violet">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-violet</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                      <div class="column-3 is-small-6 is-xsmall-12">
+                        <nav class="nav is-magenta">
+                          <div class="nav-static">
+                            <div class="nav-menu">
+                              <a class="nav-menu-item">.is-magenta</a>
+                            </div>
+                          </div>
+                        </nav>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="output">
+                <details class="accordion">
+                  <summary class="accordion-summary">.output</summary>
+                  <div class="accordion-details">
+                    <output class="output">42</output>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="preformatted-text">
+                <details class="accordion">
+                  <summary class="accordion-summary">
+                    .preformatted-text
+                  </summary>
+                  <div class="accordion-details">
+                    <pre class="preformatted-text">Preformatted text</pre>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="progress">
+                <details class="accordion">
+                  <summary class="accordion-summary">.progress</summary>
+                  <div class="accordion-details">
+                    <div>
+                      <div class="columns">
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-gray is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-red is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-orange is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-yellow is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-green is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-cyan is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-blue is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-violet is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-magenta is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-coral is-50percent"></div>
+                          </div>
+                        </div>
+                        <div class="column-3 is-small-6 is-xsmall-12">
+                          <div class="p-0.5rem">
+                            <div class="progress is-lime is-50percent"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="sample">
+                <details class="accordion">
+                  <summary class="accordion-summary">.sample</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      Program output: <samp class="sample">Hello, world!</samp>
+                    </p>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="section">
+                <details class="accordion">
+                  <summary class="accordion-summary">.section</summary>
+                  <div class="accordion-details">
+                    <section class="section">.section</section>
+                  </div>
+                </details>
+              </section>
+              <section class="py-0.5rem" name="span">
+                <details class="accordion">
+                  <summary class="accordion-summary">.span</summary>
+                  <div class="accordion-details">
+                    <p class="paragraph">
+                      Inline <span class="span">.span</span> example
+                    </p>
+                  </div>
+                </details>
+              </section>
         </section>
         <section class="py-0.5rem">
           <details class="accordion">

@@ -1,0 +1,10 @@
+@use "sass:map";
+@use "../variables/index.scss" as variables;
+@use "../mixins/index.scss" as mixins;
+
+:where(.delete) {
+  @include mixins.element();
+  color: var(--#{variables.$prefix}color-red-fore);
+  background-color: var(--#{variables.$prefix}color-red-back);
+  text-decoration: line-through;
+}

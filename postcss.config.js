@@ -4,9 +4,7 @@ module.exports = (ctx) => ({
     ctx.file.basename === "minolith.min.css"
       ? [
           require("autoprefixer"),
-          require("cssnano")({
-            preset: "default",
-          }),
+          require("cssnano")(),
         ]
       : [require("autoprefixer")],
 });

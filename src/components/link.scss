@@ -11,6 +11,10 @@
     --#{variables.$prefix}color-default-link-visited-fore,
     var(--#{variables.$prefix}color-default-visited-fore)
   );
+  --#{variables.$prefix}link-color-disabled-fore: var(
+    --#{variables.$prefix}color-default-link-disabled-fore,
+    var(--#{variables.$prefix}color-default-disabled-fore)
+  );
 
   --#{variables.$prefix}link-color-selection-fore: var(
     --#{variables.$prefix}color-default-link-selection-fore,
@@ -47,6 +51,13 @@
     color: var(--#{variables.$prefix}link-color-visited-fore);
   }
 
+  &[disabled],
+  fieldset[disabled],
+  &.is-disabled {
+    color: var(--#{variables.$prefix}link-color-disabled-fore);
+    text-decoration: none;
+  }
+
   @if (not variables.$is-skelton) {
     @each $color in variables.$allColors {
       $colorName: map.get($color, "name");
@@ -58,6 +69,10 @@
         --#{variables.$prefix}link-color-visited-fore: var(
           --#{variables.$prefix}color-#{$colorName}-link-visited-fore,
           var(--#{variables.$prefix}color-#{$colorName}-visited-fore)
+        );
+        --#{variables.$prefix}link-color-disabled-fore: var(
+          --#{variables.$prefix}color-#{$colorName}-link-disabled-fore,
+          var(--#{variables.$prefix}color-#{$colorName}-disabled-fore)
         );
         --#{variables.$prefix}link-color-selection-fore: var(
           --#{variables.$prefix}color-#{$colorName}-link-selection-fore,

@@ -1,0 +1,8 @@
+@use "sass:map";
+@use "../variables/index.scss" as variables;
+@use "../mixins/index.scss" as mixins;
+
+:where(.sample) {
+  @include mixins.element();
+  font-family: var(--minolith-font-family-code);
+}

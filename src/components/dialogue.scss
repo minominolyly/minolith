@@ -28,6 +28,15 @@
 
 :where(.dialogue) {
   //#region local css variables
+  --#{variables.$prefix}dialogue-avatar-top-offset: #{variables.$dialogue-avatar-top-offset};
+  --#{variables.$prefix}dialogue-name-font-size: #{variables.$dialogue-name-font-size};
+  --#{variables.$prefix}dialogue-name-padding-x: #{variables.$dialogue-name-padding-x};
+  --#{variables.$prefix}dialogue-name-padding-y: #{variables.$dialogue-name-padding-y};
+  --#{variables.$prefix}dialogue-message-arrow-width: #{variables.$dialogue-message-arrow-width};
+  --#{variables.$prefix}dialogue-message-arrow-height: #{variables.$dialogue-message-arrow-height};
+  --#{variables.$prefix}dialogue-message-inner-padding-x: #{variables.$dialogue-message-inner-padding-x};
+  --#{variables.$prefix}dialogue-message-inner-padding-y: #{variables.$dialogue-message-inner-padding-y};
+
   --#{variables.$prefix}dialogue-color-fore: var(
     --#{variables.$prefix}color-default-dialogue-fore,
     var(--#{variables.$prefix}color-default-fore)
@@ -107,18 +116,6 @@
     --#{variables.$prefix}border-radius-medium
   );
   --#{variables.$prefix}dialogue-border-style: solid;
-
-  --#{variables.$prefix}dialogue-avatar-size-default: #{variables.$dialogue-avatar-size-default};
-  --#{variables.$prefix}dialogue-avatar-size-small: #{variables.$dialogue-avatar-size-small};
-  --#{variables.$prefix}dialogue-avatar-size-large: #{variables.$dialogue-avatar-size-large};
-  --#{variables.$prefix}dialogue-avatar-top-offset: #{variables.$dialogue-avatar-top-offset};
-  --#{variables.$prefix}dialogue-name-font-size: #{variables.$dialogue-name-font-size};
-  --#{variables.$prefix}dialogue-name-padding-x: #{variables.$dialogue-name-padding-x};
-  --#{variables.$prefix}dialogue-name-padding-y: #{variables.$dialogue-name-padding-y};
-  --#{variables.$prefix}dialogue-message-arrow-width: #{variables.$dialogue-message-arrow-width};
-  --#{variables.$prefix}dialogue-message-arrow-height: #{variables.$dialogue-message-arrow-height};
-  --#{variables.$prefix}dialogue-message-inner-padding-x: #{variables.$dialogue-message-inner-padding-x};
-  --#{variables.$prefix}dialogue-message-inner-padding-y: #{variables.$dialogue-message-inner-padding-y};
   //#endregion local css variables
 
   @include mixins.element();

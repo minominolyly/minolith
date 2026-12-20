@@ -1,0 +1,9 @@
+@use "../variables/index.scss" as variables;
+
+:where(:root) {
+  //#region dialogue
+  --#{variables.$prefix}dialogue-avatar-size-default: #{variables.$dialogue-avatar-size-default};
+  --#{variables.$prefix}dialogue-avatar-size-small: #{variables.$dialogue-avatar-size-small};
+  --#{variables.$prefix}dialogue-avatar-size-large: #{variables.$dialogue-avatar-size-large};
+  //#endregion dialogue
+}

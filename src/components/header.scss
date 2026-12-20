@@ -3,6 +3,11 @@
 @use "../mixins/index.scss" as mixins;
 
 :where(.header) {
+  --#{variables.$prefix}header-min-height: #{variables.$header-min-height};
+  --#{variables.$prefix}header-backdrop-filter: #{variables.$header-backdrop-filter};
+  --#{variables.$prefix}header-z-index-is-sticky: #{variables.$header-z-index-is-sticky};
+  --#{variables.$prefix}header-z-index-is-fixed: #{variables.$header-z-index-is-fixed};
+
   --#{variables.$prefix}header-color-fore: var(
     --#{variables.$prefix}color-default-header-fore,
     --#{variables.$prefix}color-default-fore,

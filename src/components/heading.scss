@@ -2,9 +2,11 @@
 @use "../mixins/index.scss" as mixins;
 
 @mixin heading() {
+  --#{variables.$prefix}heading-font-family: var(--#{variables.$prefix}font-family-accent);
+
   @include mixins.element();
   display: block;
-  font-family: var(--#{variables.$prefix}font-family-heading);
+  font-family: var(--#{variables.$prefix}heading-font-family);
   font-weight: var(--#{variables.$prefix}font-weight-semibold);
 }
 

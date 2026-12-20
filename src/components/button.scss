@@ -16,6 +16,8 @@
     --#{variables.$prefix}color-default-button-border,
     var(--#{variables.$prefix}color-default-border)
   );
+  --#{variables.$prefix}button-padding-x: #{variables.$button-padding-x};
+  --#{variables.$prefix}button-padding-y: #{variables.$button-padding-y};
 
   //#region focus
   --#{variables.$prefix}button-focus-color-fore: var(

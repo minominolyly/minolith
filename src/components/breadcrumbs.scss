@@ -20,6 +20,8 @@
   --#{variables.$prefix}breadcrumb-divider-color-fore: var(
     --#{variables.$prefix}color-default-breadcrumb-divider-fore
   );
+
+  --#{variables.$prefix}breadcrumb-divider: "#{variables.$breadcrumb-divider}";
   //#endregion local css variables
 
   @include mixins.element();
